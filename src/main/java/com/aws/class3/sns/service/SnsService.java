@@ -17,7 +17,7 @@ public class SnsService {
     private final SnsClient snsClient;
 
     private static final String TOPIC_ARN =
-            "arn:aws:sns:sa-east-1:447197207642:turma-4-aws";
+            "arn:aws:sns:us-east-2:697546650890:topico-class-1";
 
     public SnsService(SnsClient snsClient) {
         this.snsClient = snsClient;
