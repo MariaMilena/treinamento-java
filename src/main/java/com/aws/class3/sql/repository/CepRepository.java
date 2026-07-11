@@ -1,7 +1,9 @@
-package com.aws.class3.dynamo.repository;
+package com.aws.class3.sql.repository;
 
-import com.aws.class3.dynamo.model.CepEntity;
 import org.springframework.stereotype.Repository;
+
+import com.aws.class3.sql.entity.CepEntity;
+
 import software.amazon.awssdk.services.dynamodb.DynamoDbClient;
 import software.amazon.awssdk.services.dynamodb.model.*;
 

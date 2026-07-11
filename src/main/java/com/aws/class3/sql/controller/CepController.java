@@ -1,7 +1,8 @@
-package com.aws.class3.dynamo.controller;
+package com.aws.class3.sql.controller;
 
-import com.aws.class3.dynamo.model.CepEntity;
-import com.aws.class3.dynamo.repository.CepRepository;
+import com.aws.class3.sql.entity.CepEntity;
+import com.aws.class3.sql.repository.CepRepository;
+
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

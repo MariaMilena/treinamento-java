@@ -1,7 +1,7 @@
 package com.aws.class3.sns.service;
 
-import com.aws.class3.dynamo.model.CepEntity;
-import com.aws.class3.dynamo.repository.CepRepository;
+import com.aws.class3.sql.entity.CepEntity;
+import com.aws.class3.sql.repository.CepRepository;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.slf4j.Logger;

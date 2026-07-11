@@ -1,4 +1,4 @@
-package com.aws.class3.dynamo.model;
+package com.aws.class3.sql.entity;
 
 public class CepEntity {
 
